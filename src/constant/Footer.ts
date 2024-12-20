@@ -21,7 +21,7 @@ export const footerData : TFooterData[] = [
     },
     {
         label:"Telegram",
-        href:"https://t.me/+251965889898"
+        href:"https://t.me/+251965886898"
     },
     {
         label:"Youtube",

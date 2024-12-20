@@ -7,7 +7,7 @@ const Footer = () => {
     return (
         <footer
             id='contact'
-            className=' z-40 relative h-[35rem] bg-[--background-dark]'
+            className=' z-40 relative h-[35rem] bg-black'
             style={{ clipPath: "polygon(0% 0, 100% 0%, 100% 100%, 0 100%)" }}
         >
             <div className='fixed footer bottom-0 h-[35rem] w-full flex flex-col justify-center'>
