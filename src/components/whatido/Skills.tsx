@@ -16,7 +16,7 @@ const data = [
         speed: 0.7
     },
     {
-        title: "wab app",
+        title: "web app",
         speed: 0.9
     },
     {

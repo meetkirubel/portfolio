@@ -83,7 +83,7 @@ body {
     font-family: 'AVGARDD';
     background-color: var(--background);
     color: var(--foreground);
-    background-image: url('../assets/images/noise.png'); /* Noise texture */
+    background-image: url('../assets/images/buried.png'); /* Noise texture */
     background-repeat: repeat;
     background-size: 450px;
 }
