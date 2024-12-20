@@ -10,8 +10,8 @@ const Hero = () => {
 
     return (
         <section className='bg-[--background]'>
-            <video src={bg} autoPlay loop muted />
-            <div className="container h-screen">
+            <video src={bg} className='z-10' autoPlay loop muted />
+            <div className="relative container h-screen z-30">
                 <div className="flex flex-col justify-center items-center h-full gap-8">
                     <div className="grid gap-4">
                         <div className="mx-auto">
