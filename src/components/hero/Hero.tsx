@@ -9,7 +9,7 @@ const Hero = () => {
     const text = ["Shaping", "the web", "With", "code"]
 
     return (
-        <section>
+        <section className='bg-[--background]'>
             <video src={bg} autoPlay loop muted />
             <div className="container h-screen">
                 <div className="flex flex-col justify-center items-center h-full gap-8">
