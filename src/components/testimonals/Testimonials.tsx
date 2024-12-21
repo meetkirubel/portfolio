@@ -42,7 +42,7 @@ const Testimonials = () => {
                         slidesPerView={"auto"}
                         spaceBetween={30}
                         autoplay={{
-                            delay: 4000,
+                            delay: 8000,
                             disableOnInteraction: false,
                         }}
                         loop
