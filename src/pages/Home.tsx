@@ -3,6 +3,7 @@ import Experience from "@/components/experience/Experience"
 import Footer from "@/components/footer/Footer"
 import Header from "@/components/header/Header"
 import Hero from "@/components/hero/Hero"
+import Modal from "@/components/modal/Modal"
 import Skill from "@/components/skill/Skill"
 import Socials from "@/components/social/Socials"
 import Testimonials from "@/components/testimonals/Testimonials"
@@ -17,6 +18,7 @@ const Home = () => {
             <SmoothScroll>
                 <Header />
                 <Socials />
+                <Modal/>
                 <main>
                     <Hero />
                     <About />

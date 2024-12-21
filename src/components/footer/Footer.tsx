@@ -55,8 +55,7 @@ export default Footer
 const SocialLink = ({ label, href }) => {
     return (
         <BoxReveal duration={.8}>
-            <a href={href} target='_blank' className='flex gap-2 capitalize items-center'>
-
+            <a href={href} target='_blank' className='flex gap-2 capitalize items-center hover:text-[--primary] trantitions'>
                 <span className=''>
                     <svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M16.2499 0.249867L0.913762 0.663722L15.836 15.586L16.2499 0.249867Z" fill="#50D890" />
