@@ -13,12 +13,28 @@ import Works from "@/components/work/Works"
 import { Suspense } from "react"
 
 const Home = () => {
+    console.log(`
+            👨‍💻 About Me:
+            ---------------------
+            💡 Developer: ${"Kirubel Gizaw"}
+            🚀 Role: Frontend Enthusiast | Backend Tinkerer
+            🛠️ Loves: React ⚛️, Tailwind 💨, and crafting clean UI/UX ✨
+            ☕ Fuel: Coffee + Code = Magic
+            
+            📬 Let's Connect:
+            - Telegram: ${"https://t.me/+251965886898"}
+            - GitHub: ${"https://github.com/meetkirubel"}
+            - LinkedIn: ${"https://linkedin.com/in/kirubel-gizaw-0789a1263"}
+            - Portfolio: ${"https://kira.abkem.com"}
+            
+            console.log("Happy Coding! 🚀");
+            `);
     return (
         <Suspense fallback={<h1>Loading...</h1>}>
             <SmoothScroll>
                 <Header />
                 <Socials />
-                <Modal/>
+                <Modal />
                 <main>
                     <Hero />
                     <About />
@@ -28,7 +44,7 @@ const Home = () => {
                     <Works />
                     <Testimonials />
                 </main>
-                <Footer/>
+                <Footer />
                 <div className="footer__shadow py-16 sm:py-0" />
             </SmoothScroll>
         </Suspense>

@@ -1,6 +1,5 @@
 import { useModal } from "@/provider/Provider";
 import { AnimatePresence } from "framer-motion";
-import { useEffect } from "react";
 import { RiCloseLargeFill } from "react-icons/ri";
 
 const Modal = () => {
@@ -9,17 +8,6 @@ const Modal = () => {
     const toggleModal = () => {
         setIsOpen(!isOpen); // Toggles the modal state
     };
-
-    useEffect(() => {
-        if (isOpen) {
-            document.body.classList.add("no-scroll");
-        } else {
-            document.body.classList.remove("no-scroll");
-        }
-        // Clean up when the component unmounts or the modal closes
-        return () => document.body.classList.remove("no-scroll");
-    }, [isOpen]);
-
     return (
         <AnimatePresence>
             {isOpen && (
