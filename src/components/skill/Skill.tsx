@@ -38,7 +38,7 @@ export default function Skill() {
             >
                 <H2 title="technical skills" />
                 <div className="relative">
-                    <div className="absolute top-0 left-[50%] translate-x-[-50%] translate-Y-[0%] w-[50%] h-[40rem]" />
+                    <div className="absolute top-0 left-[50%] translate-x-[-50%] translate-Y-[0%] w-[50%] md:w-0 h-[40rem]" />
                     <IconCloud iconSlugs={iconSlugs} />
                 </div>
             </div>
