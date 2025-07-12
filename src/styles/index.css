@@ -3,16 +3,17 @@
 @tailwind utilities;
 
 @font-face {
-    font-family: 'AVGARDD';
-    src: url('../assets/fonts/AVGARDD_2.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+  font-family: 'AVGARDD';
+  src: url('../assets/fonts/AVGARDD_2.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
 }
+
 @font-face {
-    font-family: 'AVGARDD_Light';
-    src: url('../assets/fonts/AVANTN_2_Light.woff2') format('woff2');
-    font-weight: normal;
-    font-style: normal;
+  font-family: 'AVGARDD_Light';
+  src: url('../assets/fonts/AVANTN_2_Light.woff2') format('woff2');
+  font-weight: normal;
+  font-style: normal;
 }
 
 /* 
@@ -59,42 +60,50 @@ https://ryanmulligan.dev/blog/layout-breakouts/
 */
 
 :root {
-    --background: #2f2f2f;
-    --background: #0F0F0F;
-    --background-light: #1b1b1b;
-    --background-dark: #030303;
-    --background-dark: #020202;
-    --foreground: #B7AB98;
-    --primary: #50D890;
-    --primary: #50D890;
-    --primary: #50D890;
-    --accent: #F7BDF8;
-    --low: #b7ab984d;
-    --font-light:"AVGARDD_Light"
+  --background: #2f2f2f;
+  --background: #0F0F0F;
+  --background-light: #1b1b1b;
+  --background-dark: #030303;
+  --background-dark: #020202;
+  --foreground: #B7AB98;
+  --primary: #50D890;
+  --primary: #50D890;
+  --primary: #50D890;
+  --accent: #F7BDF8;
+  --low: #b7ab984d;
+  --font-light: "AVGARDD_Light"
 }
+
 .font-light {
   font-family: var(--font-light);
 }
+
 .trantitions {
   transition: all 300ms ease-out;
 }
 
 body {
-    font-family: 'AVGARDD';
-    background-color: var(--background);
-    color: var(--foreground);
-    background-image: url('../assets/images/buried.png'); /* Noise texture */
-    background-repeat: repeat;
-    background-size: 450px;
-}
-.section{
-  background-image: url('../assets/images/noise.pg'); /* Noise texture */
-  background-image: url('../assets/images/dotnoise-light-grey.png'); /* Noise texture */
+  font-family: 'AVGARDD';
+  background-color: var(--background);
+  color: var(--foreground);
+  background-image: url('../assets/images/buried.png');
+  /* Noise texture */
   background-repeat: repeat;
   background-size: 450px;
 }
-.footer{
-  background-image: url('../assets/images/dotnoise-light-grey.png'); /* Noise texture */
+
+.section {
+  background-image: url('../assets/images/noise.pg');
+  /* Noise texture */
+  background-image: url('../assets/images/dotnoise-light-grey.png');
+  /* Noise texture */
+  background-repeat: repeat;
+  background-size: 450px;
+}
+
+.footer {
+  background-image: url('../assets/images/dotnoise-light-grey.png');
+  /* Noise texture */
   background-repeat: repeat;
   background-size: 450px;
 }
@@ -106,132 +115,143 @@ video {
   position: absolute;
   top: 50%;
   left: 50%;
-  transform: translate(-50%,-50%);
+  transform: translate(-50%, -50%);
   z-index: -10;
 }
 
 .header__shadow {
-    background: linear-gradient(180deg, var(--background) 10%, rgba(0,212,255,0) 100%);
+  background: linear-gradient(180deg, var(--background) 10%, rgba(0, 212, 255, 0) 100%);
 }
+
 .footer__shadow {
   position: fixed;
   bottom: 0;
   width: 100%;
-  background: linear-gradient(0deg, var(--background) 20%, rgba(0,212,255,0) 100%);
+  background: linear-gradient(0deg, var(--background) 20%, rgba(0, 212, 255, 0) 100%);
 }
- 
+
 p {
   line-height: 100%;
 }
 
 /*###########################  Button  ############################*/
 
-.btn{
-    border: 2px solid var(--foreground);
-    padding: .8rem 1.4rem;
-    border-radius: 2rem;
-    gap: 1rem;
-    align-items: center;
-    display: flex;
+.btn {
+  border: 2px solid var(--foreground);
+  padding: .8rem 1.4rem;
+  border-radius: 2rem;
+  gap: 1rem;
+  align-items: center;
+  display: flex;
 }
 
-.btn:hover .arrow{
-   animation: loop 700ms ease-in-out 300ms;
-    
+.btn:hover .arrow {
+  animation: loop 700ms ease-in-out 300ms;
+
 }
+
 .btn__texts {
-    transition: all 300ms ease-in-out;
+  transition: all 300ms ease-in-out;
 }
-.btn:hover .btn__texts{
-    gap: 3rem;
- }
- 
+
+.btn:hover .btn__texts {
+  gap: 3rem;
+}
+
 
 @keyframes loop {
-    0% {
-        transform: translatey(0rem);
-    }
-    55% {
-        transform: translatey(3rem);
-        opacity: 0;
-    }
-    56% {
-        transform: translatey(-3rem);
-    }
-    100% {
-        transform: translatey(0rem);
-        opacity: 1;
-    }
+  0% {
+    transform: translatey(0rem);
+  }
+
+  55% {
+    transform: translatey(3rem);
+    opacity: 0;
+  }
+
+  56% {
+    transform: translatey(-3rem);
+  }
+
+  100% {
+    transform: translatey(0rem);
+    opacity: 1;
+  }
 }
 
 
 
 .confetti-container {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    pointer-events: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.confetti-icon {
+  position: absolute;
+  color: #fff;
+  animation: fall 3s linear infinite, sway 1.5s ease-in-out infinite;
+  opacity: 0.8;
+}
+
+/* Falling animation */
+@keyframes fall {
+  0% {
+    transform: translateY(-100vh) rotate(0deg);
   }
-  
-  .confetti-icon {
-    position: absolute;
-    color: #fff;
-    animation: fall 3s linear infinite, sway 1.5s ease-in-out infinite;
-    opacity: 0.8;
+
+  100% {
+    transform: translateY(100vh) rotate(360deg);
   }
-  
-  /* Falling animation */
-  @keyframes fall {
-    0% {
-      transform: translateY(-100vh) rotate(0deg);
-    }
-    100% {
-      transform: translateY(100vh) rotate(360deg);
-    }
+}
+
+/* Side-to-side sway animation */
+@keyframes sway {
+
+  0%,
+  100% {
+    transform: translateX(-30px);
   }
-  
-  /* Side-to-side sway animation */
-  @keyframes sway {
-    0%, 100% {
-      transform: translateX(-30px);
-    }
-    50% {
-      transform: translateX(30px);
-    }
+
+  50% {
+    transform: translateX(30px);
   }
+}
+
 /*###########################  Button  ############################*/
 
 
 /*###########################  About  ############################*/
 
-  .main .mask,
-  .main .body {
-    width: 100%;
-    height: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    cursor: default;
-    flex-direction: column;
-  }
-  
-  .main .mask {
-    mask-image: url('../assets/images/mask.svg');
-    mask-repeat: no-repeat;
-    mask-size: 40px;
-    background: var(--primary);
-    position: absolute;
-    color: var(--background);
-    inset: 0;
-    height: 100%;
-    width: 100%;
-    margin: auto;
-    z-index: 2;
-    /* display: none; */
-  }
-  
+.main .mask,
+.main .body {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: default;
+  flex-direction: column;
+}
+
+.main .mask {
+  mask-image: url('../assets/images/mask.svg');
+  mask-repeat: no-repeat;
+  mask-size: 40px;
+  background: var(--primary);
+  position: absolute;
+  color: var(--background);
+  inset: 0;
+  height: 100%;
+  width: 100%;
+  margin: auto;
+  z-index: 2;
+  /* display: none; */
+}
+
 /*###########################  About  ############################*/
 
 
@@ -262,12 +282,12 @@ p {
   left: 0;
   width: 100%;
   height: 100%;
-  background: rgba(19, 19, 19, 0.8); /* Semi-transparent red */
-  backdrop-filter: blur(8px); /* Apply background blur */
+  background: rgba(19, 19, 19, 0.8);
+  /* Semi-transparent red */
+  backdrop-filter: blur(8px);
+  /* Apply background blur */
   z-index: 50;
   display: flex;
   align-items: center;
   justify-content: center;
 }
-
-

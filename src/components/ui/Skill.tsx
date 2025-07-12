@@ -31,19 +31,17 @@ export const cloudProps: Omit<ICloud, "children"> = {
         outlineColour: "#0000",
         maxSpeed: 0.04,
         minSpeed: 0.02,
-        // dragControl: false,
     },
 };
 
 const renderCustomIcon = (icon: SimpleIcon, theme: string) => {
     const bgHex = theme === "light" ? "#f3f2ef" : "#080510";
-    const fallbackHex = theme === "light" ? "#6e6e73" : "#ffffff";
     const minContrastRatio = theme === "dark" ? 2 : 1.2;
 
     return renderSimpleIcon({
         icon,
         bgHex,
-        fallbackHex,
+        fallbackHex: icon.hex || "#6e6e73", // Use the icon's default color or fallback
         minContrastRatio,
         size: 42,
         aProps: {
@@ -73,7 +71,7 @@ export function IconCloud({ iconSlugs }: DynamicCloudProps) {
         if (!data) return null;
 
         return Object.values(data.simpleIcons).map((icon) =>
-            renderCustomIcon(icon, theme || "light"),
+            renderCustomIcon(icon, theme || "light")
         );
     }, [data, theme]);
 
