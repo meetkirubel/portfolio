@@ -18,7 +18,7 @@ const Experience = () => {
             company: "Wisepixel LLC",
         },
         {
-            time: "sinc 2023",
+            time: "since 2023",
             job: "web devloper",
             company: "abkem PLC",
         },
@@ -28,7 +28,7 @@ const Experience = () => {
             company: "tednet",
         },
         {
-            time: "sinc 2022",
+            time: "since 2022",
             job: "full stack dev",
             company: "freelance",
         },
