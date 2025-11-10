@@ -25,9 +25,10 @@ export default function About() {
 
     const yS = useTransform(yStart, [0, 1], [100, 0]);
     const yE = useTransform(yEnd, [0, 1], [0, 100]);
+    const yearOfEx = new Date().getFullYear() - 2020
     return (
         <section
-           id='about'
+            id='about'
             className='h-screen'
         >
             <div
@@ -64,7 +65,7 @@ export default function About() {
                         <H2 title='About Me' />
                     </div>
                     <Paragraph
-                        paragraph='I’m a full-stack developer with 3 years of experience creating fast, user-friendly web apps that turn ideas into simple solutions.'
+                        paragraph={`I’m a full-stack developer with ${yearOfEx} years of experience creating fast, user-friendly web apps that turn ideas into simple solutions.`}
                         className='container lg:leading-[110%]'
                     />
                 </div>

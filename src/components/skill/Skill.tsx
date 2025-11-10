@@ -1,8 +1,9 @@
 import H2 from "@/components/ui/H2";
 import { IconCloud } from "@/components/ui/Skill";
 
-const iconSlugs = [
+const slugs = [
     "typescript",
+    "nestjs",
     "javascript",
     "java",
     "react",
@@ -30,6 +31,7 @@ const iconSlugs = [
 
 
 export default function Skill() {
+
     return (
         <section className="my-[4rem]">
 
@@ -39,7 +41,7 @@ export default function Skill() {
                 <H2 title="technical skills" />
                 <div className="relative">
                     <div className="absolute top-0 left-[50%] translate-x-[-50%] translate-Y-[0%] w-[50%] md:w-0 h-[40rem]" />
-                    <IconCloud iconSlugs={iconSlugs} />
+                    <IconCloud iconSlugs={slugs} />
                 </div>
             </div>
         </section>

@@ -9,29 +9,35 @@ const Experience = () => {
     const data: TExperience[] = [
         {
             time: "Now",
+            job: "full stack dev",
+            company: "freelance",
+        },
+        {
+            time: "2025",
+            job: "Full stack dev (Contract)",
+            company: "BTM",
+        },
+        {
+            time: "2024",
             job: "Full stack dev",
             company: "bluzon and go digital",
         },
         {
-            time: "2024",
-            job: "Ui/ux & frontend",
+            time: "2023",
+            job: "Ui/ux & frontend (USA remot)",
             company: "Wisepixel LLC",
         },
         {
-            time: "since 2023",
-            job: "web devloper",
-            company: "abkem PLC",
-        },
-        {
             time: "2022",
-            job: "web designer",
+            job: "web Developer",
             company: "tednet",
         },
         {
-            time: "since 2022",
+            time: "since 2020",
             job: "full stack dev",
             company: "freelance",
         },
+
     ];
 
     return (

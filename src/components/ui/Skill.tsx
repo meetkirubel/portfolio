@@ -1,5 +1,4 @@
 import { useEffect, useMemo, useState } from "react";
-import { useTheme } from "next-themes";
 import {
     Cloud,
     fetchSimpleIcons,
@@ -34,20 +33,13 @@ export const cloudProps: Omit<ICloud, "children"> = {
     },
 };
 
-const renderCustomIcon = (icon: SimpleIcon, theme: string) => {
-    const bgHex = theme === "light" ? "#f3f2ef" : "#080510";
-    const minContrastRatio = theme === "dark" ? 2 : 1.2;
-
+const renderCustomIcon = (icon: SimpleIcon) => {
     return renderSimpleIcon({
         icon,
-        bgHex,
-        fallbackHex: icon.hex || "#6e6e73", // Use the icon's default color or fallback
-        minContrastRatio,
         size: 42,
+        bgHex: "#50D890", // Background color
+        fallbackHex: "#50D890", // This forces the icon to use your color
         aProps: {
-            href: undefined,
-            target: undefined,
-            rel: undefined,
             onClick: (e: any) => e.preventDefault(),
         },
     });
@@ -61,7 +53,6 @@ type IconData = Awaited<ReturnType<typeof fetchSimpleIcons>>;
 
 export function IconCloud({ iconSlugs }: DynamicCloudProps) {
     const [data, setData] = useState<IconData | null>(null);
-    const { theme } = useTheme();
 
     useEffect(() => {
         fetchSimpleIcons({ slugs: iconSlugs }).then(setData);
@@ -71,12 +62,12 @@ export function IconCloud({ iconSlugs }: DynamicCloudProps) {
         if (!data) return null;
 
         return Object.values(data.simpleIcons).map((icon) =>
-            renderCustomIcon(icon, theme || "light")
+            renderCustomIcon(icon)
         );
-    }, [data, theme]);
+    }, [data]);
 
     return (
-        <Cloud {...cloudProps}>
+        <Cloud  {...cloudProps}>
             {renderedIcons || []}
         </Cloud>
     );
