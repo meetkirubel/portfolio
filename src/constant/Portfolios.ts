@@ -14,14 +14,14 @@ export const PortfolioData: TPortfolioData = [
   {
     title: "Dashen Bank",
     lung: "Backend",
-    img: p2,
+    img: p1,
     liveLink:
       "https://play.google.com/store/apps/details?id=com.dashen.dashensuperapp&hl=en",
   },
   {
     title: "CBE Superapp",
     lung: "Backend",
-    img: p1,
+    img: p2,
     liveLink:
       "https://play.google.com/store/apps/details?id=com.cbe.superapp&hl=en",
   },
