@@ -3,7 +3,7 @@ import { PartyButton } from "@/components/ui/Button"
 import H2 from "@/components/ui/H2"
 import UpReveal from '@/components/ui/UpReveal'
 import { motion } from "motion/react"
-import pdf from "@/assets/pdf/CV.pdf"
+import pdf from "@/assets/pdf/kirubel-gizaw-cv.pdf"
 
 const Hero = () => {
     const text = ["Shaping", "the web", "With", "code"]

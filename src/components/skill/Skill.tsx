@@ -27,6 +27,7 @@ const slugs = [
     "github",
     "tailwindcss",
     "figma",
+    "go",
 ];
 
 

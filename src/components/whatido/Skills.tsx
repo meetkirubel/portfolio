@@ -3,16 +3,17 @@ import Titles from '@/components/whatido/Title';
 
 
 const data = [
+
     {
-        title: "Creative UI/UX",
-        speed: 0.7
-    },
-    {
-        title: "cms",
+        title: "Fintech & Banking",
         speed: 0.8
     },
     {
-        title: "erp system",
+        title: "Transport Tech",
+        speed: 0.7
+    },
+    {
+        title: "Creative UI/UX",
         speed: 0.7
     },
     {
@@ -20,10 +21,9 @@ const data = [
         speed: 0.9
     },
     {
-        title: "telegram bot",
+        title: "LMS",
         speed: 0.9
     },
-
 
 ]
 

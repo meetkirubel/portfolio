@@ -25,7 +25,7 @@ export default function About() {
 
     const yS = useTransform(yStart, [0, 1], [100, 0]);
     const yE = useTransform(yEnd, [0, 1], [0, 100]);
-    const yearOfEx = new Date().getFullYear() - 2020
+    const yearOfEx = new Date().getFullYear() - 2022
     return (
         <section
             id='about'
