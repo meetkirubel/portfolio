@@ -1,6 +1,6 @@
-import p1 from "@/assets/images/projects/p1.jpg";
-import p2 from "@/assets/images/projects/p2.jpg";
-import p3 from "@/assets/images/projects/p3.jpg";
+import p1 from "@/assets/images/projects/p1.webp";
+import p2 from "@/assets/images/projects/p2.webp";
+import p3 from "@/assets/images/projects/p3.webp";
 
 export type TProject = {
   title: string;
